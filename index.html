@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đề thi cuối kì 1 – Hóa học 12 (Chương 1–4)</title>
+<style>
+:root{--bg:#f6f7fb;--cd:#fff;--tx:#1c2333;--mu:#5d6679;--pr:#2457d6;--ok:#16794a;--okb:#e3f5ec;--no:#b42318;--nob:#fde8e6;--bd:#d9deea}
+@media(prefers-color-scheme:dark){:root{--bg:#10131a;--cd:#181d28;--tx:#e8ecf6;--mu:#98a2b8;--pr:#7aa2ff;--ok:#5fd29a;--okb:#143125;--no:#ff8a7e;--nob:#3a1b18;--bd:#2c3445}}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:860px;margin:0 auto;padding:16px}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:12px;padding:16px 18px;margin:14px 0}
+h1{font-size:1.4rem;margin:.2em 0}h2{font-size:1.1rem;margin:0 0 6px}
+.mu{color:var(--mu);font-size:.92rem}
+button{font:inherit;background:var(--pr);color:#fff;border:0;border-radius:8px;padding:9px 18px;cursor:pointer}
+button.g{background:transparent;color:var(--pr);border:1px solid var(--pr)}
+input[type=text]{font:inherit;padding:8px 10px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);width:100%;max-width:300px}
+.bar{position:sticky;top:0;z-index:5;background:var(--cd);border-bottom:1px solid var(--bd);padding:8px 16px;padding-top:max(8px,env(safe-area-inset-top))}
+.bar>div{max-width:860px;margin:0 auto;display:flex;gap:12px;align-items:center;justify-content:space-between}
+#tm{font-weight:700;font-variant-numeric:tabular-nums;font-size:1.15rem}#tm.lo{color:var(--no)}
+.q{padding:12px 0;border-top:1px dashed var(--bd)}.q:first-of-type{border-top:0}
+.tg{font-size:.72rem;color:var(--mu);border:1px solid var(--bd);border-radius:99px;padding:1px 8px;white-space:nowrap}
+.op,.st label{display:block;padding:7px 10px;margin:4px 0;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
+.op.ok,.st .ok{background:var(--okb);border-color:var(--ok)}.op.no,.st .no{background:var(--nob);border-color:var(--no)}
+.st{padding:6px 0}.st .r{display:flex;gap:8px;margin-top:4px}.st .r label{margin:0;padding:4px 12px}
+.ex{background:var(--bg);border-left:3px solid var(--pr);padding:8px 12px;margin-top:8px;border-radius:6px;font-size:.93rem}
+table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid var(--bd);padding:5px 8px;text-align:center}td:first-child{text-align:left}
+.ov{position:fixed;inset:0;background:#0008;display:none;align-items:center;justify-content:center;z-index:9;padding:16px}
+.ov>div{background:var(--cd);border-radius:12px;padding:20px;max-width:380px}
+.big{font-size:2.2rem;font-weight:700;color:var(--pr)}
+.hide{display:none}
+</style></head><body>
+<div id="bar" class="bar hide"><div><span id="pg" class="mu"></span><span id="tm">50:00</span><button id="sb">Nộp bài</button></div></div>
+<div class="w">
+<div id="start" class="card">
+<h1>ĐỀ THI CUỐI KÌ 1 – HÓA HỌC 12</h1>
+<p class="mu">Phạm vi: Chương 1 (Ester – Lipid), 2 (Carbohydrate), 3 (Hợp chất chứa nitrogen), 4 (Polymer) · Theo cấu trúc đề thi tốt nghiệp THPT · Mức độ: khó</p>
+<p><b>50 phút · 28 câu · thang 10 điểm:</b> Phần I – 18 câu nhiều lựa chọn (0,25 đ/câu) · Phần II – 4 câu đúng/sai (tối đa 1 đ/câu: đúng 1 ý 0,1 đ; 2 ý 0,25 đ; 3 ý 0,5 đ; 4 ý 1 đ) · Phần III – 6 câu trả lời ngắn (0,25 đ/câu).</p>
+<table><tr><th>Chương</th><th>Phần I</th><th>Phần II</th><th>Phần III</th><th>Tổng</th></tr>
+<tr><td>1. Ester – Lipid</td><td>5</td><td>1</td><td>1</td><td>7</td></tr>
+<tr><td>2. Carbohydrate</td><td>4</td><td>1</td><td>2</td><td>7</td></tr>
+<tr><td>3. Hợp chất chứa nitrogen</td><td>5</td><td>1</td><td>2</td><td>8</td></tr>
+<tr><td>4. Polymer</td><td>4</td><td>1</td><td>1</td><td>6</td></tr>
+<tr><td><b>Tổng</b></td><td>18</td><td>4</td><td>6</td><td>28</td></tr></table>
+<p class="mu">Phân bố điểm: Biết ≈ 22,5% · Hiểu ≈ 25% · Vận dụng ≈ 52,5%.</p>
+<p><input id="nm" type="text" placeholder="Họ và tên (không bắt buộc)"></p>
+<button id="go">Bắt đầu làm bài</button>
+</div>
+<div id="res" class="card hide"></div>
+<div id="exam" class="hide"></div>
+</div>
+<div id="ov" class="ov"><div><p id="ovt"></p><button id="ovy">Nộp bài</button> <button id="ovn" class="g">Làm tiếp</button></div></div>
+<script>
+const F=s=>s.replace(/([A-Za-z\)])(\d+)/g,"$1<sub>$2</sub>");
+const CH={1:"Ester – Lipid",2:"Carbohydrate",3:"Hợp chất chứa N",4:"Polymer"};
+const P1=[
+{t:"Số ester đồng phân cấu tạo, đơn chức, mạch hở có công thức phân tử C4H8O2 và tham gia được phản ứng tráng bạc là",o:["1","2","3","4"],a:1,ch:1,e:"Chỉ ester của formic acid mới tráng bạc: HCOOCH2CH2CH3 và HCOOCH(CH3)2 → 2 chất."},
+{t:"Thủy phân hoàn toàn triglyceride X bằng dung dịch NaOH dư, thu được glycerol và ba muối: sodium palmitate, sodium stearate, sodium oleate. Số công thức cấu tạo thỏa mãn của X là",o:["2","4","3","6"],a:2,ch:1,e:"Gốc acid ở vị trí giữa có 3 cách chọn; hai gốc còn lại ở hai đầu (đổi chỗ cho nhau chỉ cho đồng phân quang học, cùng công thức cấu tạo) → 3."},
+{t:"Phát biểu nào sau đây đúng?",o:["Xà phòng giặt vẫn giặt rửa tốt trong nước cứng.","Chất giặt rửa tổng hợp dùng được trong nước cứng vì muối calcium, magnesium của chúng tan được trong nước.","Thủy phân chất béo trong môi trường acid là phản ứng một chiều.","Dầu mỡ để lâu bị ôi chủ yếu do chất béo bị hydrogen hóa."],a:1,ch:1,e:"Xà phòng tạo muối calcium/magnesium kết tủa trong nước cứng; thủy phân trong acid là thuận nghịch; mỡ ôi là do oxi hóa liên kết C=C."},
+{t:"Cho 8,8 g ethyl acetate tác dụng với 100 mL dung dịch NaOH 1,5M, đun nóng đến phản ứng hoàn toàn, cô cạn dung dịch thu được m gam chất rắn khan. Giá trị của m là",o:["8,2","12,2","9,6","10,2"],a:3,ch:1,e:"nEster = 0,1; nNaOH = 0,15 → dư 0,05. m = 0,1·82 (CH3COONa) + 0,05·40 (NaOH dư) = 10,2 g."},
+{t:"Phát biểu nào sau đây đúng?",o:["Saccharose tham gia phản ứng tráng bạc.","Glucose và fructose đều hòa tan Cu(OH)2 ở nhiệt độ thường tạo dung dịch màu xanh lam.","Cellulose tan tốt trong nước nóng.","Tinh bột và cellulose là đồng phân của nhau."],a:1,ch:2,e:"Glucose, fructose có nhiều nhóm –OH kề nhau nên tạo phức xanh lam với Cu(OH)2. Các phát biểu còn lại sai (n của tinh bột và cellulose khác nhau)."},
+{t:"Lên men m gam glucose với hiệu suất 80%, toàn bộ khí CO2 sinh ra hấp thụ vào dung dịch Ca(OH)2 dư, thu được 40 gam kết tủa. Giá trị của m là",o:["28,8","36","56,25","45"],a:3,ch:2,e:"nCO2 = nCaCO3 = 0,4 → n glucose phản ứng = 0,2 mol (36 g) → m = 36/0,8 = 45 g."},
+{t:"Cho các chất: glucose, fructose, saccharose, maltose, tinh bột, cellulose. Số chất tham gia phản ứng tráng bạc (với AgNO3/NH3 dư, đun nóng, không thủy phân trước) là",o:["2","4","3","5"],a:2,ch:2,e:"Glucose, maltose (có nhóm hemiacetal), fructose (chuyển hóa thành glucose trong môi trường kiềm) → 3 chất."},
+{t:"Thủy phân hoàn toàn (xúc tác acid) m gam hỗn hợp X gồm saccharose và maltose có số mol bằng nhau, trung hòa acid rồi cho sản phẩm tác dụng với lượng dư AgNO3 trong NH3, thu được 32,4 g Ag. Giá trị của m là",o:["25,65","34,2","51,3","17,1"],a:0,ch:2,e:"Mỗi chất a mol: saccharose → glucose + fructose; maltose → 2 glucose. Tổng 4a mol chất tráng bạc → 8a = 0,3 → a = 0,0375. m = 0,0375·(342+342) = 25,65 g."},
+{t:"Số amine bậc hai có công thức phân tử C4H11N là",o:["3","4","5","2"],a:0,ch:3,e:"CH3NHCH2CH2CH3, CH3NHCH(CH3)2, C2H5NHC2H5 → 3."},
+{t:"Dãy nào sau đây sắp xếp các chất theo chiều tăng dần lực base?",o:["NH3, C6H5NH2, CH3NH2, (CH3)2NH","(CH3)2NH, CH3NH2, NH3, C6H5NH2","C6H5NH2, NH3, CH3NH2, (CH3)2NH","C6H5NH2, CH3NH2, NH3, (CH3)2NH"],a:2,ch:3,e:"Gốc đẩy electron làm tăng, gốc hút electron (phenyl) làm giảm lực base: aniline < ammonia < methylamine < dimethylamine."},
+{t:"Số tripeptide mạch hở khác nhau tối đa, được tạo từ glycine và alanine, trong phân tử có đủ cả hai loại gốc amino acid là",o:["3","4","8","6"],a:3,ch:3,e:"Tổng 2³ = 8 tripeptide; loại Gly-Gly-Gly và Ala-Ala-Ala → 6."},
+{t:"Cho 15 g α-amino acid X (có 1 nhóm –NH2 và 1 nhóm –COOH) tác dụng vừa đủ với dung dịch HCl, thu được 22,3 g muối. X là",o:["Alanine","Valine","Glycine","Serine"],a:2,ch:3,e:"mHCl = 7,3 g → 0,2 mol = nX → M = 15/0,2 = 75 → glycine."},
+{t:"Phát biểu nào sau đây sai?",o:["Thủy phân hoàn toàn protein đơn giản thu được các α-amino acid.","Dung dịch protein có phản ứng màu biuret với Cu(OH)2 tạo hợp chất màu tím.","Phần lớn enzyme là protein, có tính chọn lọc cao, hoạt động tốt nhất ở nhiệt độ thích hợp (khoảng 30–40 °C).","Khi đun nóng, protein bị đông tụ và quá trình này luôn thuận nghịch."],a:3,ch:3,e:"Sự đông tụ protein do nhiệt thường là bất thuận nghịch (ví dụ: gạch cua nổi lên khi nấu canh cua)."},
+{t:"Cho các polymer: polyethylene, poly(vinyl chloride), nylon-6,6, poly(methyl methacrylate), poly(ethylene terephthalate), polystyrene. Số polymer được điều chế bằng phản ứng trùng hợp là",o:["3","4","5","2"],a:1,ch:4,e:"Trùng hợp: polyethylene, PVC, PMMA, polystyrene (4). Nylon-6,6 và PET được điều chế bằng trùng ngưng."},
+{t:"Cao su buna-S được điều chế bằng phản ứng đồng trùng hợp buta-1,3-diene và styrene. Cho 21,2 g cao su buna-S phản ứng tối đa với 32 g Br2 trong CCl4. Tỉ lệ số mắt xích buta-1,3-diene : styrene trong cao su là",o:["1:1","3:2","2:1","1:2"],a:2,ch:4,e:"Chỉ mắt xích butadiene (–CH2–CH=CH–CH2–, M = 54) cộng Br2: 0,2 mol → 10,8 g. Styrene: (21,2 – 10,8)/104 = 0,1 mol. Tỉ lệ 2:1."},
+{t:"Từ methane điều chế 250 kg PVC theo sơ đồ: 2CH4 → C2H2 → CH2=CHCl → PVC. Hiệu suất cả quá trình là 50%. Khối lượng methane cần dùng là",o:["320 kg","128 kg","256 kg","512 kg"],a:2,ch:4,e:"nPVC (mắt xích) = 250/62,5 = 4 kmol → cần 8 kmol CH4 (lý thuyết) → 16 kmol (H = 50%) → 16·16 = 256 kg."},
+{t:"Phát biểu nào sau đây đúng?",o:["Tơ visco là tơ bán tổng hợp, được chế biến từ cellulose.","Tơ nylon-6,6 là tơ thiên nhiên.","Cao su lưu hóa có cấu trúc mạch thẳng nên đàn hồi hơn cao su thô.","Polyethylene là polymer nhiệt rắn."],a:0,ch:4,e:"Cao su lưu hóa có cấu trúc mạng không gian (bền hơn cao su thô); nylon-6,6 là tơ tổng hợp; polyethylene là polymer nhiệt dẻo."},
+{t:"Đốt cháy hoàn toàn a mol chất béo X thu được b mol CO2 và c mol H2O, với b – c = 4a. Hydrogen hóa hoàn toàn 0,15 mol X cần vừa đủ bao nhiêu mol H2?",o:["0,15","0,30","0,45","0,60"],a:1,ch:1,e:"b – c = (k – 1)a = 4a → k = 5 = 3 (C=O) + 2 (C=C). Số mol H2 = 2·0,15 = 0,30."}
+];
+const LV1=["H","V","B","V","B","V","H","V","H","B","H","V","B","H","V","V","B","V"];
+const P2=[
+{ch:1,c:"Thí nghiệm điều chế ethyl acetate: cho 4,6 g ethanol, 9,0 g acetic acid và vài giọt H2SO4 đặc vào ống nghiệm, đun nhẹ, làm lạnh rồi thêm dung dịch NaCl bão hòa.",s:[
+["H2SO4 đặc vừa là xúc tác, vừa hút nước làm cân bằng chuyển dịch theo chiều tạo ester.",1,"Đúng. H2SO4 đặc xúc tác và hút nước."],
+["Sau khi thêm NaCl bão hòa, ethyl acetate tách thành lớp riêng nổi trên mặt dung dịch.",1,"Đúng. Ester ít tan, nhẹ hơn nước và có mùi thơm."],
+["Dùng ethanol dư thì hiệu suất tính theo acetic acid giảm.",0,"Sai. Tăng nồng độ chất đầu làm cân bằng chuyển dịch theo chiều thuận → hiệu suất tăng."],
+["Nếu hiệu suất tính theo chất thiếu là 60% thì thu được 7,92 g ethyl acetate.",0,"Sai. nEthanol = 0,1 < nAcid = 0,15 → chất thiếu là ethanol: 0,1·0,6·88 = 5,28 g."]]},
+{ch:2,c:"Nhỏ vài giọt dung dịch iodine vào hồ tinh bột thấy xuất hiện màu xanh tím. Sau đó đun hồ tinh bột với dung dịch H2SO4 loãng trong thời gian dài.",s:[
+["Tinh bột gồm amylose (mạch không phân nhánh) và amylopectin (mạch phân nhánh).",1,"Đúng."],
+["Sau khi thủy phân hoàn toàn, dung dịch thu được vẫn cho màu xanh tím với iodine.",0,"Sai. Sản phẩm là glucose, không còn tinh bột nên không có màu xanh tím."],
+["Thủy phân hoàn toàn 16,2 g tinh bột, trung hòa acid, cho sản phẩm tác dụng AgNO3/NH3 dư thu được tối đa 21,6 g Ag.",1,"Đúng. n glucose = 16,2/162 = 0,1 → nAg = 0,2 → 21,6 g."],
+["Tinh bột và cellulose đều được tạo nên từ các gốc α-glucose.",0,"Sai. Cellulose được tạo từ các gốc β-glucose."]]},
+{ch:3,c:"Aniline (C6H5NH2) được cho tác dụng với nước bromine; lysine (H2N-(CH2)4-CH(NH2)-COOH) được cho tác dụng với dung dịch HCl.",s:[
+["Aniline phản ứng với nước bromine ở nhiệt độ thường tạo kết tủa trắng 2,4,6-tribromoaniline.",1,"Đúng."],
+["Dung dịch aniline làm quỳ tím chuyển sang màu xanh.",0,"Sai. Aniline là base rất yếu, không làm đổi màu quỳ tím."],
+["Cho 9,3 g aniline tác dụng hết với nước bromine thu được 16,5 g kết tủa.",0,"Sai. n = 0,1 mol → 0,1·330 = 33,0 g."],
+["Cho 0,1 mol lysine tác dụng vừa đủ với dung dịch HCl, khối lượng muối tạo thành là 21,9 g.",1,"Đúng. Lysine (M = 146) có 2 nhóm –NH2 → muối C6H14N2O2·2HCl: 146 + 73 = 219 → 21,9 g."]]},
+{ch:4,c:"Nylon-6,6 được điều chế từ hexamethylenediamine H2N-(CH2)6-NH2 và adipic acid HOOC-(CH2)4-COOH.",s:[
+["Phản ứng tạo nylon-6,6 là phản ứng trùng ngưng, giải phóng H2O.",1,"Đúng."],
+["Nylon-6,6 chứa liên kết amide nên bị thủy phân trong cả môi trường acid và kiềm.",1,"Đúng."],
+["Trùng ngưng 11,6 g hexamethylenediamine với 14,6 g adipic acid (hiệu suất 100%) thu được 26,2 g nylon-6,6.",0,"Sai. Mỗi chất 0,1 mol, tách 0,2 mol H2O: 26,2 – 3,6 = 22,6 g."],
+["Một mẫu nylon-6,6 có phân tử khối 27346 chứa trung bình 121 mắt xích.",1,"Đúng. Mắt xích C12H22N2O2 (M = 226): 27346/226 = 121."]]}
+];
+const P3=[
+{ch:1,t:"Xà phòng hóa hoàn toàn 1 tấn mỡ chứa 85% tristearin (còn lại là tạp chất không phản ứng) bằng NaOH vừa đủ, thu được m kg xà phòng chứa 72% sodium stearate về khối lượng. Giá trị của m là bao nhiêu? (Làm tròn đến hàng đơn vị)",a:"1218",e:"nTristearin = 850/890 kmol → n sodium stearate = 3·850/890 = 2,865 kmol → 876,7 kg → m = 876,7/0,72 ≈ 1218 kg."},
+{ch:2,t:"Lên men 81 kg tinh bột (hiệu suất thủy phân 80%, hiệu suất lên men glucose 75%) thu được V lít dung dịch ethanol 46°. Biết khối lượng riêng của ethanol là 0,8 g/mL. Giá trị của V là bao nhiêu?",a:"75",e:"n glucose = 0,5·0,8 = 0,4 kmol → ethanol = 2·0,4·0,75 = 0,6 kmol = 27,6 kg → 34,5 L → V = 34,5/0,46 = 75 L."},
+{ch:2,t:"Cho các chất: glucose, fructose, saccharose, maltose, ethanol, glycerol, ethyl acetate, tinh bột. Có bao nhiêu chất hòa tan được Cu(OH)2 ở nhiệt độ thường?",a:"5",e:"Glucose, fructose, saccharose, maltose, glycerol (có các nhóm –OH liền kề) → 5 chất."},
+{ch:3,t:"Thủy phân hoàn toàn 0,1 mol tripeptide Gly-Ala-Gly bằng 500 mL dung dịch NaOH 1M (đun nóng), sau đó cô cạn dung dịch thu được m gam chất rắn khan. Giá trị của m là bao nhiêu? (Làm tròn đến hàng phần mười)",a:"38,5",e:"0,1 mol peptide cần 0,3 mol NaOH, dư 0,2 mol. m = 0,2·97 + 0,1·111 + 0,2·40 = 38,5 g (hoặc 20,3 + 20 – 1,8 = 38,5)."},
+{ch:3,t:"Hỗn hợp X gồm hai amine no, đơn chức, mạch hở, kế tiếp nhau trong dãy đồng đẳng. Cho 10,4 g X tác dụng vừa đủ với dung dịch HCl, thu được 17,7 g muối. Khối lượng của amine có phân tử khối lớn hơn trong X là bao nhiêu gam? (Làm tròn đến hàng phần mười)",a:"5,9",e:"nHCl = 7,3/36,5 = 0,2 mol; M trung bình = 52 → C2H5NH2 (45) và C3H7NH2 (59): x + y = 0,2; 45x + 59y = 10,4 → y = 0,1 → 5,9 g."},
+{ch:4,t:"Clo hóa poly(vinyl chloride) bằng Cl2 thu được một loại tơ clorin chứa 63,96% chlorine về khối lượng. Trung bình một phân tử Cl2 phản ứng với k mắt xích PVC. Giá trị của k là bao nhiêu?",a:"3",e:"k C2H3Cl + Cl2 → C2kH(3k–1)Clk+1 + HCl: %Cl = 35,5(k+1)/(62,5k + 34,5) = 0,6396 → k = 3."}
+];
+const st={p1:Array(18).fill(null),p2:P2.map(()=>[null,null,null,null]),p3:Array(6).fill("")};
+let done=false,left=3000,tm=null;
+const $=s=>document.querySelector(s);
+const ex=t=>`<div class="ex"><b>Hướng dẫn:</b> ${F(t)}</div>`;
+const num=s=>parseFloat(String(s).replace(",",".").trim());
+function ren(){
+ let h=`<div class="card"><h2>PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn</h2><p class="mu">Mỗi câu hỏi thí sinh chỉ chọn một phương án.</p>`;
+ P1.forEach((q,i)=>{h+=`<div class="q"><p><b>Câu ${i+1}.</b> ${F(q.t)} <span class="tg">${CH[q.ch]}</span></p>`;
+  q.o.forEach((o,j)=>{const c=done?(j===q.a?"ok":(st.p1[i]===j?"no":"")):"";
+   h+=`<label class="op ${c}"><input type="radio" name="a${i}" data-p="1" data-i="${i}" data-v="${j}" ${st.p1[i]===j?"checked":""} ${done?"disabled":""}> <b>${"ABCD"[j]}.</b> ${F(o)}</label>`});
+  h+=(done?ex(q.e):"")+`</div>`});
+ h+=`</div><div class="card"><h2>PHẦN II. Câu trắc nghiệm đúng sai</h2><p class="mu">Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.</p>`;
+ P2.forEach((q,i)=>{h+=`<div class="q"><p><b>Câu ${i+1}.</b> ${F(q.c)} <span class="tg">${CH[q.ch]}</span></p>`;
+  q.s.forEach((s,k)=>{const v=st.p2[i][k];
+   h+=`<div class="st"><div>${"abcd"[k]}) ${F(s[0])}</div><div class="r">`;
+   [1,0].forEach(x=>{const c=done?(x===s[1]?"ok":(v===x?"no":"")):"";
+    h+=`<label class="${c}"><input type="radio" name="b${i}${k}" data-p="2" data-i="${i}" data-k="${k}" data-v="${x}" ${v===x?"checked":""} ${done?"disabled":""}> ${x?"Đúng":"Sai"}</label>`});
+   h+=`</div>${done?`<div class="mu">${F(s[2])}</div>`:""}</div>`});
+  h+=`</div>`});
+ h+=`</div><div class="card"><h2>PHẦN III. Câu trắc nghiệm trả lời ngắn</h2><p class="mu">Nhập kết quả (dùng dấu phẩy hoặc dấu chấm thập phân đều được).</p>`;
+ P3.forEach((q,i)=>{const ok=done&&num(st.p3[i])===num(q.a);
+  h+=`<div class="q"><p><b>Câu ${i+1}.</b> ${F(q.t)} <span class="tg">${CH[q.ch]}</span></p><input type="text" data-p="3" data-i="${i}" value="${st.p3[i]}" ${done?"disabled":""} style="max-width:140px"> ${done?`<b style="color:var(--${ok?"ok":"no"})">${ok?"✔ Đúng":"✘ Đáp án: "+q.a}</b>`:""}${done?ex(q.e):""}</div>`});
+ h+=`<p class="mu">Cho nguyên tử khối: H = 1; C = 12; N = 14; O = 16; Na = 23; Cl = 35,5; Br = 80; Ag = 108.</p></div>`;
+ $("#exam").innerHTML=h;prog()}
+function prog(){const n=st.p1.filter(x=>x!==null).length+st.p2.flat().filter(x=>x!==null).length/4+st.p3.filter(x=>x.trim()).length;
+ $("#pg").textContent="Đã làm: "+Math.floor(n+1e-9)+"/28"}
+function score(){let p1=0,p2=0,p3=0;const cs={1:[0,0],2:[0,0],3:[0,0],4:[0,0]};
+ P1.forEach((q,i)=>{const r=st.p1[i]===q.a?1:0;p1+=r*.25;cs[q.ch][0]+=r;cs[q.ch][1]++});
+ P2.forEach((q,i)=>{const k=q.s.filter((s,j)=>st.p2[i][j]===s[1]).length;p2+=[0,.1,.25,.5,1][k];cs[q.ch][0]+=k/4;cs[q.ch][1]++});
+ P3.forEach((q,i)=>{const r=st.p3[i].trim()&&Math.abs(num(st.p3[i])-num(q.a))<1e-6?1:0;p3+=r*.25;cs[q.ch][0]+=r;cs[q.ch][1]++});
+ return{p1,p2,p3,t:p1+p2+p3,cs}}
+function submit(){if(done)return;done=true;clearInterval(tm);const s=score(),nm=$("#nm").value.trim();
+ const f=x=>x.toFixed(2).replace(".",",");
+ let h=`<h2>Kết quả${nm?" – "+nm:""}</h2><div class="big">${f(s.t)} / 10</div><p>Phần I: <b>${f(s.p1)}</b>/4,5 · Phần II: <b>${f(s.p2)}</b>/4 · Phần III: <b>${f(s.p3)}</b>/1,5 · Thời gian còn lại: ${$("#tm").textContent}</p><table><tr><th>Chương</th><th>Mức đạt</th></tr>`;
+ for(const c in s.cs)h+=`<tr><td>${c}. ${CH[c]}</td><td>${Math.round(100*s.cs[c][0]/s.cs[c][1])}%</td></tr>`;
+ h+=`</table><p class="mu">Cuộn xuống để xem đáp án và hướng dẫn giải từng câu.</p><button id="rt" class="g">Làm lại</button>`;
+ $("#res").innerHTML=h;$("#res").classList.remove("hide");$("#bar").classList.add("hide");$("#rt").onclick=()=>location.reload();
+ ren();scrollTo({top:0})}
+function tick(){left--;const m=Math.floor(left/60),s=left%60;$("#tm").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");$("#tm").classList.toggle("lo",left<300);if(left<=0)submit()}
+$("#go").onclick=()=>{$("#start").classList.add("hide");$("#exam").classList.remove("hide");$("#bar").classList.remove("hide");ren();tm=setInterval(tick,1000)};
+$("#exam").addEventListener("input",e=>{const d=e.target.dataset;if(done||!d.p)return;
+ if(d.p==="1")st.p1[+d.i]=+d.v;else if(d.p==="2")st.p2[+d.i][+d.k]=+d.v;else st.p3[+d.i]=e.target.value;prog()});
+$("#sb").onclick=()=>{const un=28-(+$("#pg").textContent.match(/\d+/)[0]);$("#ovt").textContent=un>0?`Bạn còn ${un} câu chưa hoàn thành. Nộp bài ngay?`:"Bạn đã làm hết các câu. Nộp bài?";$("#ov").style.display="flex"};
+$("#ovn").onclick=()=>$("#ov").style.display="none";
+$("#ovy").onclick=()=>{$("#ov").style.display="none";submit()};
+</script></body></html>
